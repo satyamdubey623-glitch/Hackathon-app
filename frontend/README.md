@@ -1,16 +1,37 @@
-# React + Vite
+# Hackathon App Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React 19 frontend for the Hackathon App project, built with Vite 8 and Oxlint.
 
-Currently, two official plugins are available:
+## Requirements
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js 20.19+ or 22.12+
+- npm
 
-## React Compiler
+## Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```powershell
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+The development server uses Vite hot module replacement and is normally available at `http://localhost:5173`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Scripts
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run lint` | Check source code with Oxlint |
+| `npm run preview` | Preview the production build |
+
+## Source Layout
+
+- `src/main.jsx` - React entry point
+- `src/App.jsx` - Main application component
+- `src/App.css` - Component styles
+- `src/index.css` - Global styles and theme variables
+- `src/assets/` - Imported images and logos
+- `public/` - Static public assets
+
+For complete repository setup and deployment details, see the [root README](../README.md).
